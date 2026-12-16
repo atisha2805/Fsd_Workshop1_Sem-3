@@ -191,6 +191,7 @@ Through these assignments and experiments, I gained practical experience in:
 **Atisha Baranwal**
 
 B.Tech – Computer Science and Engineering (Data Science)  
+Year-2nd
 ABES Engineering College
 
 GitHub: [@atisha2805](https://github.com/atisha2805)
