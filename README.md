@@ -197,4 +197,3 @@ GitHub: [@atisha2805](https://github.com/atisha2805)
 
 ---
 
-*This repository is maintained as part of the Full Stack Development Workshop – Semester 3.*
